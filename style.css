@@ -1,0 +1,6 @@
+.nav-link:hover {
+    color: #89C9BB !important; /* Force la couleur verte au survol */
+}
+.nav-link.active {
+    color: #89C9BB !important; /* Garde la couleur verte si actif */
+}
